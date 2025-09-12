@@ -15,6 +15,8 @@ gulp.task('publish',['build'], function(done) {
 		done();
 	}
 
+
+	
 	var publisher = awspublish.create({
 		region: aws.Region,
 		params: {Bucket: aws.Bucket},
